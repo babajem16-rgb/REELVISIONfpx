@@ -1,0 +1,5 @@
+{
+  "name": "FPX ReelVision",
+  "description": "An AI-powered previsualization tool for filmmakers that converts scripts into detailed shot lists and generates storyboard sketches using Gemini.",
+  "requestFramePermissions": []
+}
